@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Galeria | Exercício Gulp</title>
+  <link rel="stylesheet" href="css/main.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <main class="gallery">
+    <header class="gallery__header">
+      <h1>Galeria de imagens</h1>
+      <div class="filters" role="group" aria-label="Filtrar imagens">
+        <button type="button" data-filter="all" aria-pressed="true">Todas</button>
+        <button type="button" data-filter="natureza" aria-pressed="false">Natureza</button>
+        <button type="button" data-filter="cotidiano" aria-pressed="false">Cotidiano</button>
+      </div>
+      <p class="gallery__status" role="status">6 imagens</p>
+    </header>
+    <div class="gallery__grid">
+      <figure data-category="natureza">
+        <img src="images/bird-ga5d9ed257_1920.jpg" alt="Pássaro">
+        <figcaption>Pássaro</figcaption>
+      </figure>
+      <figure data-category="natureza">
+        <img src="images/birds-g6b63afc7a_1920.jpg" alt="Aves">
+        <figcaption>Aves</figcaption>
+      </figure>
+      <figure data-category="natureza">
+        <img src="images/butterfly-g7f3546b64_1920.jpg" alt="Borboleta" loading="lazy">
+        <figcaption>Borboleta</figcaption>
+      </figure>
+      <figure data-category="cotidiano">
+        <img src="images/hands-gc143a78ba_1920.png" alt="Mãos" loading="lazy">
+        <figcaption>Mãos</figcaption>
+      </figure>
+      <figure data-category="natureza">
+        <img src="images/lilies-g19bcb21a4_1920.jpg" alt="Lírios" loading="lazy">
+        <figcaption>Lírios</figcaption>
+      </figure>
+      <figure data-category="cotidiano">
+        <img src="images/street-gddeece843_1920.jpg" alt="Rua" loading="lazy">
+        <figcaption>Rua</figcaption>
+      </figure>
+    </div>
+  </main>
+</body>
+</html>

@@ -1,0 +1,90 @@
+$paper: #f5f2e9;
+$surface: #fffdf7;
+$ink: #23352b;
+$accent: #2f5842;
+$border: #cbd6c9;
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: $paper;
+  color: $ink;
+  font-family: system-ui, sans-serif;
+}
+
+.gallery {
+  width: min(72rem, 100% - 3rem);
+  margin-inline: auto;
+  padding-block: clamp(2.5rem, 7vw, 6rem);
+
+  &__header {
+    margin-bottom: 2rem;
+  }
+
+  &__status {
+    margin: 0.75rem 0 0;
+    font-size: 0.9rem;
+  }
+
+  &__grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr));
+    gap: 1.25rem;
+  }
+}
+
+h1 {
+  margin: 0 0 1.25rem;
+  font: 500 clamp(2.5rem, 6vw, 5rem)/1 Georgia, serif;
+  letter-spacing: -0.04em;
+}
+
+.filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+
+  button {
+    padding: 0.5rem 0.9rem;
+    border: 1px solid $border;
+    border-radius: 99rem;
+    background: $surface;
+    color: $ink;
+    cursor: pointer;
+    font: inherit;
+
+    &[aria-pressed='true'] {
+      background: $accent;
+      border-color: $accent;
+      color: white;
+    }
+
+    &:focus-visible {
+      outline: 2px solid $accent;
+      outline-offset: 3px;
+    }
+  }
+}
+
+figure {
+  margin: 0;
+  overflow: hidden;
+  border: 1px solid $border;
+  border-radius: 0.5rem;
+  background: $surface;
+
+  img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+  }
+
+  figcaption {
+    padding: 0.75rem 1rem;
+    font-weight: 600;
+  }
+}

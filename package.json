@@ -1,0 +1,19 @@
+{
+  "name": "ebac-exercicio-gulp",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Exercício Gulp da EBAC com Sass, imagens e JavaScript.",
+  "scripts": {
+    "build": "gulp"
+  },
+  "engines": {
+    "node": ">=20.19.0"
+  },
+  "devDependencies": {
+    "gulp": "5.0.1",
+    "gulp-sass": "6.0.1",
+    "gulp-terser": "2.1.0",
+    "sass": "1.106.1",
+    "sharp": "0.34.5"
+  }
+}
