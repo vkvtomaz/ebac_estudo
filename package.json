@@ -1,0 +1,13 @@
+{
+  "name": "ebac-exercicio-grunt",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build": "grunt"
+  },
+  "devDependencies": {
+    "grunt": "1.6.1",
+    "less": "4.9.1",
+    "terser": "5.44.1"
+  }
+}
