@@ -1,0 +1,20 @@
+@media @tablet {
+  .container {
+    max-width: 80%;
+  }
+
+  .products {
+    grid-template-columns: @product-grid[tablet-columns];
+    column-gap: @product-grid[tablet-column-gap];
+  }
+}
+
+@media @mobile {
+  .products {
+    display: block;
+  }
+
+  .product-item {
+    margin-bottom: 32px;
+  }
+}
